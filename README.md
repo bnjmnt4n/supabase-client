@@ -1,5 +1,7 @@
 # supabase-client
 
+**Note:** Improved types based on this repository were shipped in [`@supabase/postgrest-js` v1.0.0-next.1](https://github.com/supabase/postgrest-js/releases/tag/v1.0.0-next.1) and [`@supabase/supabase-js` v1.0.0-next.1](https://github.com/supabase/supabase-js/releases/tag/v1.0.0-next.1).
+
 An alternative TypeScript-based Supabase client.
 
 This package is an alternative to the official [`@supabase/supabase-js`](https://github.com/supabase/supabase-js) client, with the intention of experiment with better TypeScript type definitions. In the future, this package might also contain other experiments such as a more tree-shaking-friendly API, and other UX/DX improvements, with the hope that they might eventually be upstreamed into [`@supabase/supabase-js` v2](https://github.com/supabase/supabase-js/issues/170).
